@@ -1,0 +1,85 @@
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.scanner-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.scanner {
+    width: 360px;
+    height: 360px;
+    border-radius: 50%;
+    position: relative;
+    background: radial-gradient(
+        circle at center,
+        rgba(255,255,255,0.08),
+        rgba(0,0,0,0.9)
+    );
+    box-shadow:
+        0 0 60px rgba(110,231,255,0.35),
+        inset 0 0 40px rgba(110,231,255,0.15);
+}
+
+.scanner::before {
+    content: "";
+    position: absolute;
+    inset: 18px;
+    border-radius: 50%;
+    border: 1px solid rgba(110,231,255,0.35);
+}
+
+.scanner::after {
+    content: "";
+    position: absolute;
+    inset: -14px;
+    border-radius: 50%;
+    border: 1px solid rgba(110,231,255,0.15);
+}
+.scanner-text {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    color: rgba(255, 255, 255, 0.85);
+    text-shadow:
+        0 0 12px rgba(110,231,255,0.6),
+        0 0 24px rgba(110,231,255,0.35);
+    pointer-events: none;
+}
+@keyframes rotateScan {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.scan-line {
+    position: absolute;
+    width: 50%;
+    height: 2px;
+    background: linear-gradient(
+        to right,
+        rgba(110,231,255,0),
+        rgba(110,231,255,0.9)
+    );
+    top: 50%;
+    left: 50%;
+    transform-origin: left center;
+    animation: rotateScan 6s linear infinite;
+    filter: blur(0.5px);
+}
+.scanner-brand {
+    display: inline-block;
+}

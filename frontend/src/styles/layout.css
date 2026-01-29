@@ -1,0 +1,319 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: radial-gradient(
+        circle at top left,
+        #0b1220 0%,
+        #020409 45%,
+        #000000 100%
+    );
+    color: #ffffff;
+}
+
+body.light {
+    background: #f5f7fb;
+    color: #111827;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 95%;
+    padding: 18px 40px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    z-index: 100;
+}
+
+.nav-left {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    flex: 1;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    transform: translateX(-2px);
+}
+
+.nav-btn {
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: 1px solid #1f2937;
+    background: transparent;
+    color: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.nav-btn.primary {
+    background: #ffffff;
+    color: #000000;
+    border: none;
+}
+
+.hero-wrapper {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero,
+.hero-action {
+    position: absolute;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.hero.hidden {
+    opacity: 0;
+    transform: translateY(-40px);
+    pointer-events: none;
+}
+
+.hero-action {
+    opacity: 0;
+    transform: translateY(40px);
+    margin-top: 160px;
+     /* Moved down as requested */
+}
+
+
+.hero-action.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.hero-action .nav-btn {
+    font-size: 18px;
+    padding: 18px 36px;
+    border-radius: 14px;
+}
+
+.spacer {
+    height: 20vh;
+}
+
+.about-section {
+    min-height: 60vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 0px 20px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+.card-container {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1000px;
+}
+
+.info-card {
+    flex: 1;
+    min-width: 300px;
+    max-width: 450px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 40px;
+    transition: all 0.4s ease;
+    cursor: default;
+    position: relative;
+    overflow: hidden;
+}
+
+.info-card h3 {
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+}
+
+.info-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #9ca3af;
+    margin-bottom: 16px;
+}
+
+.info-card .highlight {
+    color: #6ee7ff;
+    font-weight: 600;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(110, 231, 255, 0.5);
+    background: rgba(255, 255, 255, 0.06);
+    box-shadow: 0 0 30px rgba(110, 231, 255, 0.15);
+}
+
+body.light .info-card {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+body.light .info-card h3 {
+    color: #111827;
+}
+
+body.light .info-card p {
+    color: #4b5563;
+}
+
+body.light .info-card .highlight {
+    color: #0070f3;
+}
+
+body.light .info-card:hover {
+    border-color: #0070f3;
+    box-shadow: 0 0 30px rgba(0, 112, 243, 0.2);
+    transform: translateY(-5px);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/* ======================== */
+/* RESULTS PAGE STYLES      */
+/* ======================== */
+
+.results-page {
+    min-height: 100vh;
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    padding-top: 100px; /* Space for navbar */
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.results-content {
+    max-width: 900px;
+    width: 100%;
+    padding: 0 32px;
+    animation: fadeIn 0.8s ease-out;
+}
+
+/* Card Styling */
+.result-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 32px;
+    margin-bottom: 28px;
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+/* HOVER GLOW EFFECT (Dark Mode) */
+.result-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(110, 231, 255, 0.5);
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 30px rgba(110, 231, 255, 0.15);
+}
+
+.card-title {
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-weight: 600;
+    color: #9ca3af; /* Muted label */
+}
+
+.card-value {
+    font-size: 22px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+}
+
+.skills-list {
+    font-size: 18px;
+    line-height: 1.8;
+    padding-left: 20px;
+    margin: 0;
+    color: #e5e7eb;
+}
+
+/* Button Styling */
+.action-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    margin-bottom: 80px;
+}
+
+.scan-again-btn {
+    padding: 16px 36px;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 50px; /* Pill shape matches other buttons */
+    border: none;
+    cursor: pointer;
+    background: #ffffff;
+    color: #000000;
+    letter-spacing: 0.5px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+.scan-again-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.4);
+}
+
+/* ======================== */
+/* LIGHT MODE - RESULTS     */
+/* ======================== */
+
+.results-page.light-mode {
+    background-color: #f5f7fb;
+    color: #111827;
+}
+
+.results-page.light-mode .result-card {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* HOVER GLOW EFFECT (Light Mode) */
+.results-page.light-mode .result-card:hover {
+    border-color: #0070f3;
+    box-shadow: 0 0 30px rgba(0, 112, 243, 0.15);
+}
+
+.results-page.light-mode .card-title {
+    color: #6b7280;
+}
+
+.results-page.light-mode .card-value,
+.results-page.light-mode .skills-list {
+    color: #111827;
+}
+
+.results-page.light-mode .scan-again-btn {
+    background: #000000;
+    color: #ffffff;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+}
+
+.results-page.light-mode .scan-again-btn:hover {
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}

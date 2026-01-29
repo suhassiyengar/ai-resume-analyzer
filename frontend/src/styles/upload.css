@@ -1,0 +1,188 @@
+.upload-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+}
+
+.upload-shell {
+    width: 520px;
+    padding: 24px 28px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.015);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.upload-shell.focused {
+    border-color: rgba(110, 231, 255, 0.5);
+    box-shadow: 0 0 18px rgba(110, 231, 255, 0.18);
+}
+
+.upload-shell:focus-within {
+    border-color: rgba(110, 231, 255, 0.45);
+    box-shadow: 0 0 20px rgba(110, 231, 255, 0.18);
+}
+
+.upload-input {
+    width: 100%;
+    padding: 14px 0;
+    font-size: 15px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255,255,255,0.18);
+    color: #ffffff;
+    outline: none;
+}
+
+.upload-input::placeholder {
+    color: #9ca3af;
+}
+
+.upload-input:focus {
+    border-bottom-color: rgba(110, 231, 255, 0.7);
+}
+
+.role-dropdown {
+    margin-top: 6px;
+    border-radius: 10px;
+    background: rgba(0,0,0,0.6);
+    border: 1px solid rgba(255,255,255,0.1);
+    max-height: 180px;
+    overflow-y: auto;
+}
+
+.role-item {
+    padding: 10px 14px;
+    font-size: 14px;
+    cursor: pointer;
+    color: #e5e7eb;
+}
+
+.role-item:hover {
+    background: rgba(110,231,255,0.12);
+}
+
+.upload-file-row {
+    margin-top: 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 14px;
+}
+
+.upload-file-row .file-name {
+    color: #9ca3af;
+    font-size: 13px;
+    font-style: italic;
+}
+
+.upload-file-row label {
+    padding: 10px 24px;
+    border-radius: 50px;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.3);
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.upload-file-row label:hover {
+    background: rgba(255,255,255,0.1);
+    border-color: #ffffff;
+    box-shadow: 0 0 15px rgba(255,255,255,0.1);
+}
+
+.upload-action {
+    margin-top: 32px;
+}
+
+.upload-action button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 50px;
+    background: transparent;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border: 1px solid rgba(255,255,255,0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.upload-action button:hover {
+    background: rgba(255,255,255,0.1);
+    border-color: rgba(110,231,255,0.8);
+    box-shadow: 0 0 20px rgba(110,231,255,0.2);
+    transform: translateY(-1px);
+}
+
+.upload-action button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    border-color: rgba(255,255,255,0.1);
+    box-shadow: none;
+    transform: none;
+}
+
+.light-mode .upload-shell {
+    background: rgba(0, 0, 0, 0.02);
+    border-color: rgba(0, 0, 0, 0.12);
+}
+
+.light-mode .upload-shell.focused,
+.light-mode .upload-shell:focus-within {
+    border-color: rgba(0, 0, 0, 0.3);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+}
+
+.light-mode .upload-input {
+    color: #111827;
+    border-bottom-color: rgba(0, 0, 0, 0.2);
+}
+
+.light-mode .upload-input::placeholder {
+    color: #6b7280;
+}
+
+.light-mode .upload-input:focus {
+    border-bottom-color: #000000;
+}
+
+.light-mode .upload-file-row label,
+.light-mode .upload-action button {
+    color: #111827;
+    border-color: rgba(0, 0, 0, 0.25);
+}
+
+.light-mode .upload-file-row label:hover,
+.light-mode .upload-action button:hover {
+    background: rgba(0, 0, 0, 0.06);
+    border-color: #000000;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+}
+
+.light-mode .upload-file-row .file-name {
+    color: #4b5563;
+}
+
+.light-mode .role-dropdown {
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.light-mode .role-item {
+    color: #1f2937;
+}
+
+.light-mode .role-item:hover {
+    background: #f3f4f6;
+}
