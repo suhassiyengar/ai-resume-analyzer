@@ -52,6 +52,15 @@ Problem formulation and analytical thinking
 
 Full-stack application integration
 
+
+## 🎥 Demo Video
+
+<video width="600" controls>
+  <source src="https://github.com/suhassiyengar/ai-resume-analyzer/raw/main/Screen%20Recording%202026-01-28%20202504.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+
 🚀 Future Improvements
 
 Use advanced embeddings (e.g., Sentence-BERT)
